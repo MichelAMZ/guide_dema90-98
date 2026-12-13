@@ -1,0 +1,5 @@
+# MAWUSSI : publier uniquement l’application portable
+*
+!.gitignore
+!index.html
+!Guide-90-18-V17.html
