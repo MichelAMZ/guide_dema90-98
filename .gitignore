@@ -1,5 +1,6 @@
-# MAWUSSI : publier uniquement l’application portable
+# MAWUSSI : publier uniquement les fichiers publics
 *
 !.gitignore
 !index.html
-!Guide-90-18-V17.html
+!Guide-demarrage-90-18-AM-XPERTIVES.html
+!mawussi.html
